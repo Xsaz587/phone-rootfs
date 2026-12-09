@@ -1,0 +1,7 @@
+<resources>
+    <string name="container_notification_channel">Linux container</string>
+    <string name="container_notification_title">Linux Container</string>
+    <string name="container_notification_text">Linux environment is running</string>
+    <string name="stop">Stop</string>
+    <string name="open">Open</string>
+</resources>
